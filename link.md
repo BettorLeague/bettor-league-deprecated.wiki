@@ -1,1 +1,2 @@
 https://philipwalton.github.io/solved-by-flexbox/demos/sticky-footer/
+https://stackblitz.com/edit/angular-material-expandable-table-rows?file=app%2Fapp.component.html
