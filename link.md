@@ -3,3 +3,4 @@
 * https://github.com/edcarroll/ng2-semantic-ui
 * https://angular-2-training-book.rangle.io/handout/routing/routeparams.html
 * https://stackoverflow.com/questions/36417931/angular-2-ngif-and-css-transition-animation
+* https://stackoverflow.com/questions/43202250/how-to-convert-string-to-date-in-angular2-typescript
