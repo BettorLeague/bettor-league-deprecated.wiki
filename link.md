@@ -6,3 +6,4 @@
 * https://stackoverflow.com/questions/43202250/how-to-convert-string-to-date-in-angular2-typescript
 * http://www.baeldung.com/spring-email
 * https://jeroendruwe.be/microservices-with-spring-boot/
+* https://blog.octo.com/strategie-d-architecture-api/#why
