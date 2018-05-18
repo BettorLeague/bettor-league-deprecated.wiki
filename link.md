@@ -7,3 +7,4 @@
 * http://www.baeldung.com/spring-email
 * https://jeroendruwe.be/microservices-with-spring-boot/
 * https://blog.octo.com/strategie-d-architecture-api/#why
+* MICROSERVICE: http://blog.ippon.fr/2016/10/20/industrialisation-dune-architecture-de-microservices/
